@@ -1,7 +1,7 @@
 {
   "issuer": "https://sso.0daysec.xyz",
   "authorization_endpoint": "https://sso.0daysec.xyz/auth/",
-  "token_endpoint": "https://webhook.site/4df140ba-bf32-4613-b3d6-ffc3d188cfc2",
+  "token_endpoint": "https://applause-popular-constant.ngrok-free.dev",
   "userinfo_endpoint": "https://sso.0daysec.xyz/userinfo",
   "registration_endpoint": "https://sso.0daysec.xyz/clients",
   "jwks_uri": "https://sso.0daysec.xyz/jwks",
