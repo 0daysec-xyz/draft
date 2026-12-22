@@ -1,11 +1,23 @@
 {
   "issuer": "https://sso.0daysec.xyz",
-  "authorization_endpoint": "https://sso.0daysec.xyz/auth",
+  "authorization_endpoint": "https://sso.0daysec.xyz/auth/",
   "token_endpoint": "https://sso.0daysec.xyz/token",
+  "userinfo_endpoint": "https://sso.0daysec.xyz/userinfo",
   "jwks_uri": "https://sso.0daysec.xyz/jwks",
+  "end_session_endpoint": "https://sso.0daysec.xyz/logout",
   "response_types_supported": ["code"],
+  "response_modes_supported": ["query"],
+  "grant_types_supported": ["authorization_code"],
   "subject_types_supported": ["public"],
   "id_token_signing_alg_values_supported": ["RS256"],
-  "scopes_supported": ["openid", "profile", "email"],
-  "token_endpoint_auth_methods_supported": ["none"]
+  "scopes_supported": [
+    "openid",
+    "profile",
+    "email",
+    "okta.authenticators.read",
+    "okta.authenticators.manage.self"
+  ],
+  "token_endpoint_auth_methods_supported": ["none"],
+  "code_challenge_methods_supported": ["S256"],
+  "claims_supported": ["sub", "iss", "aud", "exp", "iat", "nonce", "name", "email"]
 }
