@@ -4,6 +4,19 @@
   "_links": {
     "organization": {
       "href": "https://integrator-4717752.okta.com"
+    },
+    "alternate": {
+      "href": "https://sso.0daysec.xyz"
     }
+  },
+  "alternates": [
+    {
+      "href": "https://sso.0daysec.xyz"
+    }
+  ],
+  "settings": {
+    "analyticsCollectionEnabled": true,
+    "bugReportingEnabled": true,
+    "itpEnabled": true
   }
 }
